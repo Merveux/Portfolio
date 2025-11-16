@@ -1,0 +1,27 @@
+.container {
+    display:flex;
+    height:auto;
+    width:auto;
+}
+.container__image {
+    position:relative;
+}
+.text-image {
+    position:absolute;
+    bottom:0px;
+    right:0px;
+    color:red;
+}
+.container__paragraph {
+    font-size:20px;
+    font-family:Brush Script MT;
+    font-weight:bold;
+}
+.container__image {
+    display:flex;
+    gap:0px;
+}
+.container__paragraph .college {
+    color:red;
+}
+

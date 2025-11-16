@@ -1,0 +1,32 @@
+* {
+    margin:0px;
+    padding:0px;
+}
+.container {
+    width:100vw;
+    height:100vh;
+    background-color:brown;
+    display:grid;
+    place-items:center;
+}
+.calculator {
+    background-color:green;
+}
+.calculator__display {
+    height:30vh;
+}
+.calculator__board {
+}
+button {
+    width:60px;
+    height:60px;
+    margin:10px;
+    background-color:blue;
+    color:white;
+    font-size:30px;
+    border:none;
+    cursor:pointer;
+}
+#equal {
+    height:140px;
+}

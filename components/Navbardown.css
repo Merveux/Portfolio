@@ -1,0 +1,38 @@
+.containerbottom {
+    display:flex;
+    gap:450px;
+    background-color:rgb(29, 29, 117);
+    height:200px;
+}
+.bottomimage {
+    width:40px;
+    height:40px;
+}
+.midlinks {
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+}
+.secondmidlinks {
+    text-decoration:none;
+    color:red;
+}
+.links {
+    display:flex;
+    gap:2px;
+    align-items:center;
+}
+.comment {
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+.commentbox {
+    position:relative;
+    left:98px;
+    resize:none;
+    overflow:hidden;
+}
+.containerbottom .comment textarea {
+    background-color:rgb(35, 35, 112);
+}

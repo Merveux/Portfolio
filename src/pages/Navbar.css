@@ -1,0 +1,35 @@
+.navigators {
+    display:flex;
+    gap:30px;
+    justify-content:right;
+    background-color:black;
+    height:10vh;
+    align-items:center;
+}
+#navihome {
+    text-decoration:none;
+    color:rgb(131, 209, 245);
+    width:50px;
+    height:20px;
+}
+#navihome:hover {
+opacity:40%;
+}
+#naviabout:hover {
+opacity:40%;
+}
+#naviblog:hover {
+    opacity:40%;
+}
+#naviabout{
+    text-decoration:none;
+    color:white;
+    width:50px;
+    height:20px;
+}
+#naviblog{
+    text-decoration:none;
+    color:white;
+    width:50px;
+    height:20px;
+}

@@ -1,0 +1,39 @@
+.container{
+    width:100%;
+    height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+* {
+    background-color:blue;
+}
+nav{
+    position:relative;
+    left:44vw;
+    bottom:20vh;
+}
+.searchbox {
+    padding:20px;
+    font-size:30px;
+    border:5px dotted yellow;
+    outline:none;
+    color:white;
+}
+.submit_box {
+    padding:10px;
+    font-size:40px;
+    border:10px solid green;
+    background-color:yellow;
+    color:black;
+    cursor:pointer;
+}
+.condition__temp {
+    font-size:50px;
+}
+.condition__dateTime {
+    font-size:30px;
+}
+.condition__location {
+    font-size:30px;
+}

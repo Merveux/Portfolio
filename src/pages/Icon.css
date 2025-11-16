@@ -1,0 +1,13 @@
+.searchbar {
+    display:flex;
+    gap:0px;
+    justify-content:center;
+}
+input {
+    background-color:yellow;
+    padding:5px;
+}
+button {
+    background-color:blue;
+    cursor:pointer;
+}

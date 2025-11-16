@@ -1,0 +1,63 @@
+.container-first{
+position:relative;
+}
+.container-second{
+position:relative;
+}
+.text-video {
+    position:absolute;
+    top:0px;
+    right:0px;
+}
+.text-video2 {
+    position:absolute;
+    top:0px;
+    right:0px;
+}
+.container {
+    display:flex;
+    gap:110px;
+}
+.holder {
+    display:flex;
+    gap:5px;
+    justify-content:center;
+    height:400px;
+    align-items:center;
+    background-color: green;
+}
+.linked {
+    display:flex;
+    flex-direction:column;
+    background-color:blue;
+    width:30vw;
+    gap:200px;
+    height:50vh;
+    border:10px solid yellow;
+}
+.linked:hover {
+    opacity:0.6;
+}
+
+.linked button {
+    background-color:yellow;
+    cursor:pointer;
+    font-style:oblique;
+    font-size:20px;
+}
+.linked p {
+    font-style:oblique;
+}
+.href {
+    background-color:red;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-decoration:none;
+    cursor:pointer;
+}
+.href2 {
+    text-decoration:none;
+    font-size:20px;
+    color:black;
+}
